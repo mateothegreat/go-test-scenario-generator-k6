@@ -1,0 +1,66 @@
+scenarios:
+    scenario_1:
+        executor: ramping-arrival-rate
+        stages:
+            - duration: 30s
+              target: 111
+            - duration: 4m48s
+              target: 111
+            - duration: 30s
+              target: 0
+        startRate: 0
+        timeUnit: 1s
+        preAllocatedVUs: 50
+        maxVUs: 200
+    scenario_2:
+        executor: ramping-arrival-rate
+        stages:
+            - duration: 30s
+              target: 101
+            - duration: 3m51s
+              target: 101
+            - duration: 30s
+              target: 0
+        startRate: 0
+        timeUnit: 1s
+        preAllocatedVUs: 50
+        maxVUs: 200
+    scenario_3:
+        executor: ramping-arrival-rate
+        stages:
+            - duration: 30s
+              target: 108
+            - duration: 3m33s
+              target: 108
+            - duration: 30s
+              target: 0
+        startRate: 0
+        timeUnit: 1s
+        preAllocatedVUs: 50
+        maxVUs: 200
+    scenario_4:
+        executor: ramping-arrival-rate
+        stages:
+            - duration: 30s
+              target: 111
+            - duration: 4m26s
+              target: 111
+            - duration: 30s
+              target: 0
+        startRate: 0
+        timeUnit: 1s
+        preAllocatedVUs: 50
+        maxVUs: 200
+    scenario_5:
+        executor: ramping-arrival-rate
+        stages:
+            - duration: 30s
+              target: 114
+            - duration: 2m25s
+              target: 114
+            - duration: 30s
+              target: 0
+        startRate: 0
+        timeUnit: 1s
+        preAllocatedVUs: 50
+        maxVUs: 200
